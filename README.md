@@ -1,9 +1,3 @@
-Here is a clean, report-ready `README.md` along with conventional commit messages for all of your project scripts so your GitHub repository is well-organized and easy to follow.
-
----
-
-### `README.md`
-
 ```markdown
 # Multi-Zone Smart Building HVAC Optimizer (DAA)
 
