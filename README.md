@@ -1,4 +1,3 @@
-```markdown
 # Multi-Zone Smart Building HVAC Optimizer (DAA)
 
 A Design and Analysis of Algorithms (DAA) benchmark suite for multi-room HVAC control balancing thermal comfort, indoor/outdoor air quality (PM2.5), and energy cost under a shared building power cap (`shared_power_cap_kw`, default `15.0 kW`).
